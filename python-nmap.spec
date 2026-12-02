@@ -1,11 +1,11 @@
 Summary:	Use nmap and access scan results from python
 Name:		python-nmap
 Version:	0.3.4
-Release:	2
+Release:	3
 Source0:	http://xael.org/norman/python/python-nmap/%{name}-%{version}.tar.gz
 Group:		Development/Python
 License:	GPLv3+
-URL:		https://xael.org/norman/python/python-nmap/
+URL:		https://nmap.org/
 BuildArch:	noarch
 BuildRequires: python-devel
 
