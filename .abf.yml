@@ -4,4 +4,4 @@ removed_sources:
   python-nmap-0.3.2.tar.gz: d1ac75711fbefdf87a4837515496f29a9d559a5d
   python-nmap-0.3.3.tar.gz: 4cc38589b649867db0ec604b4398bf46b60fb09e
 sources:
-  python-nmap-0.3.4.tar.gz: 0a3651ab41418707e53d37498d757534e4c68edf
+  python-nmap-0.7.1.tar.gz: bcc103d60746ad1b5ebab9b38352451fc031b2f6

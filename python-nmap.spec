@@ -1,11 +1,11 @@
 Summary:	Use nmap and access scan results from python
 Name:		python-nmap
-Version:	0.3.4
-Release:	3
-Source0:	http://xael.org/norman/python/python-nmap/%{name}-%{version}.tar.gz
+Version:	0.7.1
+Release:	1
+Source0:	https://files.pythonhosted.org/packages/f7/1b/8e6b3d1461331e4e8600faf099e7c62ba3c1603987dafdd558681fb8ba37/%{name}-%{version}.tar.gz
 Group:		Development/Python
 License:	GPLv3+
-URL:		https://nmap.org/
+URL:		https://pypi.org/project/python-nmap/
 BuildArch:	noarch
 BuildRequires: python-devel
 
@@ -27,8 +27,9 @@ to a callback function defined by the user.
 %install
 python setup.py install \
 	--root=%{buildroot} \
+	--prefix=%{_prefix}
 
 %files
-%doc README.txt CHANGELOG
+%doc README.rst CHANGELOG
 %{py_puresitedir}/nmap/
 %{py_puresitedir}/python_nmap-%{version}-py%{py_ver}.egg-info
